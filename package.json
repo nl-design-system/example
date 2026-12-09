@@ -16,7 +16,7 @@
   "packageManager": "pnpm@12.23.0+sha512.02da94ffaf133f46074322afe552f90d40b5f71ae259aefbccdacc5085b1d617e98d65e0131f5748b9b67445978ee5055d7d59a473f1eef0d504854fefcd5975",
   "engines": {
     "//": "Update @types/node to match the highest node version here",
-    "node": "^24.22.3 || ^26.13.1",
+    "node": "^24.24.0 || ^26.15.0",
     "pnpm": "^12"
   },
   "devDependencies": {
@@ -25,7 +25,7 @@
     "@eslint/json": "0.14.0",
     "@nl-design-system/eslint-config": "2.2.0",
     "@nl-design-system/tsconfig": "1.0.5",
-    "@types/node": "26.6.6",
+    "@types/node": "26.6.11",
     "eslint": "9.39.2",
     "eslint-config-prettier": "10.1.8",
     "eslint-plugin-perfectionist": "4.15.1",
